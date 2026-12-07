@@ -18,7 +18,7 @@ public class Lab4Window3 extends JFrame { //klasa dziedziczy po jFrame, czyli ju
     private JPanel jpanel;
     //private JLabel jlabel;
     public Lab4Window3() {
-        setTitle("Laboratorium 4 - zadanie 3. (kolrowanie tekstu)");
+        setTitle("Laboratorium 4 - zadanie 3. (kolorowanie tekstu)");
         setSize(500, 200);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
