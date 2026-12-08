@@ -23,7 +23,7 @@ public class Lab4Window1 extends JFrame { //klasa dziedziczy po jFrame, czyli ju
 
         jpanel = new JPanel(); //na nim sa wszystkie przyciski
         setLocationRelativeTo(null);
-        jpanel.setLayout(new FlowLayout()); //zamiast "null" wybralem FlowLayout bo automatycznie przy rozciaganiu okna ladnie sie robi
+        jpanel.setLayout(new FlowLayout()); //zamiast "null" wybralem FlowLayout bo automatycznie przy rozciaganiu okna ladnie sie robi: elementy uklada obok siebie
         add(jpanel);
 
         JTextField textfield = new JTextField("Wyświetlanie współrzędnych.", 30); //drugi parametr to rozmiar pola tekstowego
