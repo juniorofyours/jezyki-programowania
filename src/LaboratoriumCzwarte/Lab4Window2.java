@@ -15,7 +15,6 @@ import java.awt.event.MouseEvent;
 
 public class Lab4Window2 extends JPanel { //jest to panel, a nie okno. okno trzeba zrobic
 
-
     private int coordinateOfSquare_X = 100, coordinateOfSquare_Y = 100;
     private int coordinateOfCircle_X = 100, coordinateOfCircle_Y = 200;
     private int sizeOfSquare = 50, diameterOfCircle = 50;
@@ -39,17 +38,18 @@ public class Lab4Window2 extends JPanel { //jest to panel, a nie okno. okno trze
                         cursorOffset_X = param_X - coordinateOfSquare_X;
                         cursorOffset_Y = param_Y - coordinateOfSquare_Y;
                     }
-                } else {
-                    int centerOfCircle_X = coordinateOfCircle_X + diameterOfCircle/2;
-                    int centerOfCircle_Y = coordinateOfCircle_Y + diameterOfCircle/2;
-                    double hypotenuse = Math.hypot(param_X - centerOfCircle_X, param_Y - centerOfCircle_Y); // hypotenuse - przeciprostokatna
-
-                    if(hypotenuse <= diameterOfCircle/2) {
-                        shape = Figure.CIRCLE;
-                        cursorOffset_X = param_X - coordinateOfCircle_X;
-                        cursorOffset_Y = param_Y - coordinateOfCircle_Y;
-                    }
                 }
+
+                int centerOfCircle_X = coordinateOfCircle_X + diameterOfCircle/2;
+                int centerOfCircle_Y = coordinateOfCircle_Y + diameterOfCircle/2;
+                double hypotenuse = Math.hypot(param_X - centerOfCircle_X, param_Y - centerOfCircle_Y); // hypotenuse - przeciprostokatna
+
+                if(hypotenuse <= diameterOfCircle/2) {
+                    shape = Figure.CIRCLE;
+                    cursorOffset_X = param_X - coordinateOfCircle_X;
+                    cursorOffset_Y = param_Y - coordinateOfCircle_Y;
+                }
+
             }
 
             @Override
@@ -79,17 +79,17 @@ public class Lab4Window2 extends JPanel { //jest to panel, a nie okno. okno trze
     @Override
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
-
+        //warstwa dolna
         g.setColor(Color.YELLOW);
         g.fillOval(coordinateOfCircle_X, coordinateOfCircle_Y, diameterOfCircle, diameterOfCircle);
 
+        //warstwa gorna
         g.setColor(Color.PINK);
         g.fillRect(coordinateOfSquare_X, coordinateOfSquare_Y, sizeOfSquare, sizeOfSquare);
     }
 
-
+        //main mozna wsadzic w Kanwe (u mnie to Lab4Window2), kiedy uzywa sie zasmej kanwy bez zadnych innych paneli i paskow
     public static void main(String[] args) {
-        System.out.println("Wspolrzedne:");
         //EDT
         SwingUtilities.invokeLater(new Runnable() {
             @Override

@@ -56,7 +56,6 @@ public class Lab4Window3 extends JFrame { //klasa dziedziczy po jFrame, czyli ju
 
 
     public static void main(String[] args) {
-        System.out.println("Wspolrzedne:");
         //EDT
         SwingUtilities.invokeLater(new Runnable() {
             @Override
