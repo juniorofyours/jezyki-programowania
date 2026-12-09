@@ -15,7 +15,7 @@ public class Lab4Window5 extends JFrame{
 
     private JLabel statusLabel;
 
-    class KanwaLab4 extends JPanel implements MouseListener, MouseWheelListener { //jest to panel, a nie okno. okno trzeba zrobic
+    class KanwaZad5 extends JPanel implements MouseListener, MouseWheelListener { //jest to panel, a nie okno. okno trzeba zrobic
 
         private int coordinateOfSquare_X = 100, coordinateOfSquare_Y = 100;
         private int coordinateOfCircle_X = 100, coordinateOfCircle_Y = 200;
@@ -24,7 +24,7 @@ public class Lab4Window5 extends JFrame{
         private Figure chosenShape = null;
         private int maxSize = 100, minSize = 20;
 
-        public KanwaLab4() {
+        public KanwaZad5() {
             setPreferredSize(new Dimension(425, 300)); //preferowany rozmiar (aby window.pack() nie zepsulo)
             setBackground(Color.WHITE);
             addMouseListener(this);
@@ -140,7 +140,7 @@ public class Lab4Window5 extends JFrame{
         add(sidePanel, BorderLayout.WEST);
 
 
-        KanwaLab4 kanwa = new KanwaLab4();
+        KanwaZad5 kanwa = new KanwaZad5();
         add(kanwa, BorderLayout.CENTER);
 
         pack(); //automatycznie ustawia rozmiar okna jframe
