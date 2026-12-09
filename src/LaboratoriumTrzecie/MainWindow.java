@@ -18,12 +18,12 @@ public class MainWindow extends JFrame {
 
     public MainWindow() {
         int buttonW1=150, buttonW2=125, buttonH1=25, buttonH2=30; //szerokosci i wysokosci przyciskow
-        setTitle("GUI w Swing - zadania 1-3");
+        setTitle("GUI w Swing - zadania 1-3, 5");
         setSize(500, 500);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
         mainPanel = new JPanel(); //na nim sa wszystkie przyciski
-        mainPanel.setLayout(null); //dzieki temu dziala setBounds()
+        mainPanel.setLayout(null); //dzieki temu dziala setBounds() - bo inaczej kurczylyby sie wszystkie elementy wewnatrz mainPanel
         add(mainPanel);
 
         //wiadomość powitalna
